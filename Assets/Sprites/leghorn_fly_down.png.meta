@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 074f10cad74d10e45bb88152844f28de
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7937035361700083395
+    second: leghorn_fly_down_0
+  - first:
+      213: 8474105270418995387
+    second: leghorn_fly_down_1
+  - first:
+      213: 3072096850851755451
+    second: leghorn_fly_down_2
+  - first:
+      213: 1691189482960281662
+    second: leghorn_fly_down_3
+  - first:
+      213: -6724074032174492260
+    second: leghorn_fly_down_4
+  - first:
+      213: -4766814291336342955
+    second: leghorn_fly_down_5
+  - first:
+      213: -6680144680542679316
+    second: leghorn_fly_down_6
+  - first:
+      213: 6017005672447970437
+    second: leghorn_fly_down_7
+  - first:
+      213: -9220886312981534161
+    second: leghorn_fly_down_8
+  - first:
+      213: -8190483951664632770
+    second: leghorn_fly_down_9
+  - first:
+      213: -1472373003571655289
+    second: leghorn_fly_down_10
+  - first:
+      213: -4052806077460276348
+    second: leghorn_fly_down_11
+  - first:
+      213: 1092294585744646787
+    second: leghorn_fly_down_12
+  - first:
+      213: -5470837638804070810
+    second: leghorn_fly_down_13
+  - first:
+      213: -6662769269549339270
+    second: leghorn_fly_down_14
+  - first:
+      213: -6351995187336732005
+    second: leghorn_fly_down_15
+  - first:
+      213: 2792735704269873972
+    second: leghorn_fly_down_16
+  - first:
+      213: -6228409061370292216
+    second: leghorn_fly_down_17
+  - first:
+      213: 2103685808904742363
+    second: leghorn_fly_down_18
+  - first:
+      213: 1042781696460399546
+    second: leghorn_fly_down_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: leghorn_fly_down_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 28
+        width: 152
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d390728046cf9d190800000000000000
+      internalID: -7937035361700083395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_1
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 25
+        width: 144
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8f69088d11a9570800000000000000
+      internalID: 8474105270418995387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_2
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 50
+        width: 145
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb57d962fc742aa20800000000000000
+      internalID: 3072096850851755451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_3
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 168
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3069bbdfdf487710800000000000000
+      internalID: 1691189482960281662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_4
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 167
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c959fcc1b4a4fa2a0800000000000000
+      internalID: -6724074032174492260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_5
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 49
+        width: 138
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55254ae58afd8ddb0800000000000000
+      internalID: -4766814291336342955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_6
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 27
+        width: 145
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceec9045ecb5b43a0800000000000000
+      internalID: -6680144680542679316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_7
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 129
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c85c597c2b08350800000000000000
+      internalID: 6017005672447970437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_8
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 131
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a6970b0c4d80080800000000000000
+      internalID: -9220886312981534161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_9
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 115
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ced72bd3e855e80800000000000000
+      internalID: -8190483951664632770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_10
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 107
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d8c31ed84119be0800000000000000
+      internalID: -1472373003571655289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_11
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b9f61685a81c7c0800000000000000
+      internalID: -4052806077460276348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_12
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3826465732c982f00800000000000000
+      internalID: 1092294585744646787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_13
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 22
+        width: 44
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e1f3b372ea314b0800000000000000
+      internalID: -5470837638804070810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 23
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d6f1476a61983a0800000000000000
+      internalID: -6662769269549339270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_15
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 28
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b92adcb080e29d7a0800000000000000
+      internalID: -6351995187336732005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_16
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 22
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4336e84935ac1c620800000000000000
+      internalID: 2792735704269873972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_17
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 36
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808133d45fe3099a0800000000000000
+      internalID: -6228409061370292216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_18
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 27
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd52ccee81bc13d10800000000000000
+      internalID: 2103685808904742363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_fly_down_19
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 20
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab32dc39d64b87e00800000000000000
+      internalID: 1042781696460399546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      leghorn_fly_down_0: -7937035361700083395
+      leghorn_fly_down_1: 8474105270418995387
+      leghorn_fly_down_10: -1472373003571655289
+      leghorn_fly_down_11: -4052806077460276348
+      leghorn_fly_down_12: 1092294585744646787
+      leghorn_fly_down_13: -5470837638804070810
+      leghorn_fly_down_14: -6662769269549339270
+      leghorn_fly_down_15: -6351995187336732005
+      leghorn_fly_down_16: 2792735704269873972
+      leghorn_fly_down_17: -6228409061370292216
+      leghorn_fly_down_18: 2103685808904742363
+      leghorn_fly_down_19: 1042781696460399546
+      leghorn_fly_down_2: 3072096850851755451
+      leghorn_fly_down_3: 1691189482960281662
+      leghorn_fly_down_4: -6724074032174492260
+      leghorn_fly_down_5: -4766814291336342955
+      leghorn_fly_down_6: -6680144680542679316
+      leghorn_fly_down_7: 6017005672447970437
+      leghorn_fly_down_8: -9220886312981534161
+      leghorn_fly_down_9: -8190483951664632770
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

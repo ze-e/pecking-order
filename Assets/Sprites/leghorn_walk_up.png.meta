@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 63a6a445d7967f841900dc1285b435a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2075229820022305005
+    second: leghorn_walk_up_0
+  - first:
+      213: -8670655320492447003
+    second: leghorn_walk_up_1
+  - first:
+      213: -1191912385536603108
+    second: leghorn_walk_up_2
+  - first:
+      213: 3566849077789400385
+    second: leghorn_walk_up_3
+  - first:
+      213: -7700579399808782651
+    second: leghorn_walk_up_4
+  - first:
+      213: -7274500973163146967
+    second: leghorn_walk_up_5
+  - first:
+      213: 8820189900911464254
+    second: leghorn_walk_up_6
+  - first:
+      213: 2425964420206749509
+    second: leghorn_walk_up_7
+  - first:
+      213: -6569993527579307818
+    second: leghorn_walk_up_8
+  - first:
+      213: -5662552364186402242
+    second: leghorn_walk_up_9
+  - first:
+      213: -8132164769879513224
+    second: leghorn_walk_up_10
+  - first:
+      213: -1806157757124091859
+    second: leghorn_walk_up_11
+  - first:
+      213: -608584641804691271
+    second: leghorn_walk_up_12
+  - first:
+      213: 7050597432876930713
+    second: leghorn_walk_up_13
+  - first:
+      213: -4849112837961362095
+    second: leghorn_walk_up_14
+  - first:
+      213: 7039876470017827517
+    second: leghorn_walk_up_15
+  - first:
+      213: -5101783585833465504
+    second: leghorn_walk_up_16
+  - first:
+      213: 3403323061045321590
+    second: leghorn_walk_up_17
+  - first:
+      213: -1341373582671578569
+    second: leghorn_walk_up_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: leghorn_walk_up_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 131
+        width: 231
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fc546497d4333e0800000000000000
+      internalID: -2075229820022305005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_1
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 189
+        width: 16
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea6234dce4aba780800000000000000
+      internalID: -8670655320492447003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_2
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 141
+        width: 226
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1cc3b8100a757fe0800000000000000
+      internalID: -1191912385536603108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_3
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 201
+        width: 8
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d1119965eff7130800000000000000
+      internalID: 3566849077789400385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_4
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 142
+        width: 232
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cee4b5d5db022590800000000000000
+      internalID: -7700579399808782651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_5
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 201
+        width: 10
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921906828e7cb0b90800000000000000
+      internalID: -7274500973163146967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_6
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 143
+        width: 236
+        height: 294
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3fc057cbfb976a70800000000000000
+      internalID: 8820189900911464254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_7
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 142
+        width: 235
+        height: 295
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547e82079c1caa120800000000000000
+      internalID: 2425964420206749509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_8
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 77
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0150c22b1b2d4a0800000000000000
+      internalID: -6569993527579307818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_9
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 88
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e320f9250a29a61b0800000000000000
+      internalID: -5662552364186402242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_10
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 107
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877a2645a3fb42f80800000000000000
+      internalID: -8132164769879513224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_11
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 100
+        width: 63
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d206d4ed61d3fe6e0800000000000000
+      internalID: -1806157757124091859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_12
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 134
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b819712e7fdd87f0800000000000000
+      internalID: -608584641804691271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_13
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 88
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99619e07201c8d160800000000000000
+      internalID: 7050597432876930713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_14
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 97
+        width: 69
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155d689c09d74bcb0800000000000000
+      internalID: -4849112837961362095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_15
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 98
+        width: 70
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db22b02c95aa2b160800000000000000
+      internalID: 7039876470017827517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_16
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 101
+        width: 61
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0694a7debd2d239b0800000000000000
+      internalID: -5101783585833465504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_17
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 91
+        width: 70
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f508dda480b3f20800000000000000
+      internalID: 3403323061045321590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leghorn_walk_up_18
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 99
+        width: 62
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a74cd55db726de0800000000000000
+      internalID: -1341373582671578569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      leghorn_walk_up_0: -2075229820022305005
+      leghorn_walk_up_1: -8670655320492447003
+      leghorn_walk_up_10: -8132164769879513224
+      leghorn_walk_up_11: -1806157757124091859
+      leghorn_walk_up_12: -608584641804691271
+      leghorn_walk_up_13: 7050597432876930713
+      leghorn_walk_up_14: -4849112837961362095
+      leghorn_walk_up_15: 7039876470017827517
+      leghorn_walk_up_16: -5101783585833465504
+      leghorn_walk_up_17: 3403323061045321590
+      leghorn_walk_up_18: -1341373582671578569
+      leghorn_walk_up_2: -1191912385536603108
+      leghorn_walk_up_3: 3566849077789400385
+      leghorn_walk_up_4: -7700579399808782651
+      leghorn_walk_up_5: -7274500973163146967
+      leghorn_walk_up_6: 8820189900911464254
+      leghorn_walk_up_7: 2425964420206749509
+      leghorn_walk_up_8: -6569993527579307818
+      leghorn_walk_up_9: -5662552364186402242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

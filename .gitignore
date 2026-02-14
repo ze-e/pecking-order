@@ -1,0 +1,79 @@
+############################################
+# Unity Generated Folders
+############################################
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+
+############################################
+# Unity Asset Meta Files (Keep these!)
+############################################
+# IMPORTANT:
+# DO NOT ignore .meta files
+# Unity requires them for GUID consistency
+
+############################################
+# Rider / VSCode / Visual Studio
+############################################
+
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+############################################
+# OS Generated Files
+############################################
+
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################################
+# Crash Reports
+############################################
+
+sysinfo.txt
+crashlytics-build.properties
+
+############################################
+# Builds & Player Data
+############################################
+
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.ipa
+*.dmg
+
+############################################
+# Addressables / Generated Data
+############################################
+
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/aa/*
+
+############################################
+# Test Coverage
+############################################
+
+coverage/
